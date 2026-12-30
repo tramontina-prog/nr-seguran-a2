@@ -1,0 +1,690 @@
+{
+  "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs",
+  "observacao": "Resumos e seções em linguagem simples, escritos para este app. O texto que vale legalmente é o oficial, na fonte acima.",
+  "normas": [
+    {
+      "id": 1,
+      "codigo": "NR-1",
+      "titulo": "Disposições Gerais e Gerenciamento de Riscos Ocupacionais",
+      "situacao": "vigente",
+      "resumo": "Norma-base das NRs: manda a empresa identificar, avaliar e controlar os riscos do trabalho por meio do PGR.",
+      "secoes": {
+        "objetivo": "Estabelecer as regras gerais de segurança e saúde no trabalho e obrigar o empregador a gerenciar os riscos ocupacionais de forma contínua, não só quando acontece um acidente.",
+        "campoDeAplicacao": "Vale para praticamente toda empresa com empregados regidos pela CLT, de qualquer porte e ramo, com regras simplificadas para micro e pequenas empresas de baixo risco.",
+        "principaisObrigacoes": [
+          "Elaborar e manter o Programa de Gerenciamento de Riscos (PGR), com inventário de riscos e plano de ação.",
+          "Informar os trabalhadores sobre riscos, medidas de prevenção e resultados de exames e avaliações.",
+          "Permitir que representantes dos trabalhadores acompanhem a percepção de riscos e as ações de prevenção."
+        ],
+        "treinamentosEDocumentos": "Treinamentos previstos nas NRs podem ser feitos a distância quando a norma permite, com registro e certificado. Documentos centrais: PGR, inventário de riscos e plano de ação, guardados e atualizados.",
+        "pontosDeAtencao": "O PGR não é papel para gaveta: precisa ser revisto quando o processo muda ou após acidente. Microempresa de baixo risco pode ser dispensada do PGR, mas nunca de cuidar da segurança."
+      }
+    },
+    {
+      "id": 2,
+      "codigo": "NR-2",
+      "titulo": "Inspeção Prévia",
+      "situacao": "revogada",
+      "resumo": "Tratava da inspeção do local antes de a empresa começar a funcionar. Foi revogada.",
+      "secoes": {
+        "objetivo": "Originalmente, garantir que um estabelecimento novo só começasse a operar depois de inspecionado e aprovado quanto à segurança.",
+        "campoDeAplicacao": "Não se aplica mais: a norma foi revogada e a exigência de inspeção prévia para abrir empresa deixou de existir nesse formato.",
+        "principaisObrigacoes": [
+          "Nenhuma obrigação atual decorre desta norma, por estar revogada.",
+          "As obrigações de segurança continuam valendo pelas demais NRs, principalmente a NR-1.",
+          "Quem abrir empresa hoje deve cumprir o gerenciamento de riscos desde o primeiro dia."
+        ],
+        "treinamentosEDocumentos": "Não há treinamentos nem documentos exigidos por esta norma revogada. Guarde apenas o histórico, se a empresa tiver registros antigos da época em que ela valia.",
+        "pontosDeAtencao": "Cuidado com material antigo citando a NR-2 como vigente. Para fins práticos, trate-a como referência histórica e siga a NR-1."
+      }
+    },
+    {
+      "id": 3,
+      "codigo": "NR-3",
+      "titulo": "Embargo e Interdição",
+      "situacao": "vigente",
+      "resumo": "Permite parar obra ou atividade quando há risco grave e iminente para os trabalhadores.",
+      "secoes": {
+        "objetivo": "Dar ao auditor-fiscal do trabalho o poder de embargar obra ou interditar máquina, setor ou atividade que ofereça risco grave e iminente à integridade física dos trabalhadores.",
+        "campoDeAplicacao": "Aplica-se a qualquer obra, estabelecimento ou atividade onde seja constatada situação de risco grave e iminente, em qualquer ramo econômico.",
+        "principaisObrigacoes": [
+          "Cumprir imediatamente a ordem de embargo ou interdição, sem retomar a atividade por conta própria.",
+          "Corrigir as irregularidades apontadas e comprovar a correção para pedir a suspensão da medida.",
+          "Manter os salários dos trabalhadores durante a paralisação causada pela interdição."
+        ],
+        "treinamentosEDocumentos": "Não exige treinamento específico, mas exige documentos: auto de embargo/interdição, laudo técnico da situação e comprovação das correções feitas para a liberação.",
+        "pontosDeAtencao": "Descumprir embargo ou interdição é infração grave e pode gerar multa pesada e responsabilização criminal se alguém se machucar. Só retome com autorização formal."
+      }
+    },
+    {
+      "id": 4,
+      "codigo": "NR-4",
+      "titulo": "Serviços Especializados em Segurança e em Medicina do Trabalho",
+      "situacao": "vigente",
+      "resumo": "Define quando a empresa precisa ter equipe própria de segurança e medicina do trabalho (SESMT).",
+      "secoes": {
+        "objetivo": "Obrigar empresas com certo número de empregados e grau de risco a manter profissionais de segurança e saúde — engenheiro e técnico de segurança, médico, enfermeiro e auxiliar de enfermagem do trabalho.",
+        "campoDeAplicacao": "Aplica-se a empresas privadas e públicas e órgãos da administração direta e indireta com empregados regidos pela CLT, conforme quadro de dimensionamento por risco e número de empregados.",
+        "principaisObrigacoes": [
+          "Dimensionar e registrar o SESMT conforme o grau de risco e o total de empregados.",
+          "Garantir que os profissionais tenham tempo e autonomia para atuar na prevenção, sem desvio de função.",
+          "Manter entrosamento do SESMT com a CIPA e apoiar suas ações."
+        ],
+        "treinamentosEDocumentos": "Os profissionais precisam de formação específica da área (ex.: técnico de segurança, medicina do trabalho). Documentos: registro do SESMT no órgão regional e relatórios de atividades.",
+        "pontosDeAtencao": "Empresa pode contratar SESMT compartilhado ou prestadora em alguns casos previstos. Dimensionar errado ou deixar o SESMT só no papel é autuação comum."
+      }
+    },
+    {
+      "id": 5,
+      "codigo": "NR-5",
+      "titulo": "Comissão Interna de Prevenção de Acidentes e de Assédio",
+      "situacao": "vigente",
+      "resumo": "Regula a CIPA: comissão de empregados e empresa que previne acidentes e atua contra o assédio.",
+      "secoes": {
+        "objetivo": "Criar um canal permanente, com representantes eleitos dos trabalhadores e indicados pela empresa, para prevenir acidentes, doenças do trabalho e assédio de qualquer natureza.",
+        "campoDeAplicacao": "Aplica-se às empresas conforme o número de empregados e o grau de risco; empresas menores podem ter apenas um representante nomeado para cumprir as atribuições.",
+        "principaisObrigacoes": [
+          "Realizar eleição dos representantes dos empregados e garantir estabilidade aos eleitos.",
+          "Reunir a CIPA mensalmente, registrar atas e acompanhar o plano de trabalho.",
+          "Promover ações de prevenção ao assédio, com canal de denúncias e apuração sigilosa."
+        ],
+        "treinamentosEDocumentos": "Membros da CIPA fazem treinamento específico antes da posse, com carga horária definida na norma. Documentos: atas de eleição e reuniões, calendário anual e mapa de riscos quando aplicável.",
+        "pontosDeAtencao": "A CIPA não é só para acidente: desde a atualização, assédio moral e sexual também são pauta obrigatória, com procedimentos internos de recebimento e apuração de denúncias."
+      }
+    },
+    {
+      "id": 6,
+      "codigo": "NR-6",
+      "titulo": "Equipamento de Proteção Individual - EPI",
+      "situacao": "vigente",
+      "resumo": "Diz quais EPIs a empresa fornece de graça, como escolher, treinar, conservar e fiscalizar o uso.",
+      "secoes": {
+        "objetivo": "Proteger o trabalhador quando as medidas coletivas não eliminam o risco, garantindo EPI adequado, gratuito, em bom estado e com uso efetivamente fiscalizado.",
+        "campoDeAplicacao": "Aplica-se a todo trabalho em que persista risco à saúde ou segurança após as medidas de proteção coletiva e de organização do trabalho.",
+        "principaisObrigacoes": [
+          "Fornecer EPI com Certificado de Aprovação (CA), adequado ao risco e ao tamanho do trabalhador, sem custo.",
+          "Treinar sobre uso correto, guarda e conservação, e registrar a entrega de cada EPI.",
+          "Exigir e fiscalizar o uso, substituindo imediatamente o EPI danificado ou vencido."
+        ],
+        "treinamentosEDocumentos": "Treinamento de uso do EPI é obrigatório para quem recebe. Documentos: ficha de entrega de EPI assinada, registro de treinamento e controle de validade do CA.",
+        "pontosDeAtencao": "EPI é a última barreira, não a primeira: antes vêm eliminar o risco e proteger coletivamente. EPI sem CA ou vencido é como se não existisse para a fiscalização."
+      }
+    },
+    {
+      "id": 7,
+      "codigo": "NR-7",
+      "titulo": "Programa de Controle Médico de Saúde Ocupacional",
+      "situacao": "vigente",
+      "resumo": "Regula o PCMSO e os exames médicos: admissão, periódicos, retorno ao trabalho e demissão.",
+      "secoes": {
+        "objetivo": "Acompanhar a saúde dos trabalhadores ao longo do vínculo, detectando cedo doenças relacionadas ao trabalho e verificando se a pessoa está apta para a função.",
+        "campoDeAplicacao": "Aplica-se a todas as empresas com empregados, com exames e periodicidade definidos conforme os riscos da função e a idade do trabalhador.",
+        "principaisObrigacoes": [
+          "Elaborar e cumprir o PCMSO, coordenado por médico do trabalho quando exigido.",
+          "Realizar exames admissional, periódico, de retorno, de mudança de risco e demissional, emitindo o ASO.",
+          "Investigar casos de doença ocupacional e comunicar quando houver relação com o trabalho."
+        ],
+        "treinamentosEDocumentos": "Não há treinamento de trabalhadores previsto, mas há documentos essenciais: PCMSO, Atestado de Saúde Ocupacional (ASO) de cada exame e prontuário médico guardado por anos.",
+        "pontosDeAtencao": "ASO não é burocracia: exame vencido ou incompatível com o risco da função gera autuação e pode travar admissões, demissões e contratos com clientes."
+      }
+    },
+    {
+      "id": 8,
+      "codigo": "NR-8",
+      "titulo": "Edificações",
+      "situacao": "vigente",
+      "resumo": "Exige condições mínimas de segurança nos prédios de trabalho: pisos, escadas e circulação.",
+      "secoes": {
+        "objetivo": "Garantir que os locais de trabalho sejam construídos e mantidos sem risco de queda, tropeço, desabamento ou choque para quem circula e trabalha neles.",
+        "campoDeAplicacao": "Aplica-se a edificações onde se desenvolvem atividades laborais, como galpões, escritórios, lojas e indústrias.",
+        "principaisObrigacoes": [
+          "Manter pisos sem buracos ou saliências perigosas e áreas de circulação desobstruídas.",
+          "Proteger aberturas no piso e nas paredes e instalar guarda-corpos onde houver risco de queda.",
+          "Garantir escadas, rampas e passarelas firmes, com corrimão e boa iluminação."
+        ],
+        "treinamentosEDocumentos": "Não prevê treinamento específico. Documentos práticos: laudos de inspeção predial, manutenção de telhados e estruturas e registros de correção de irregularidades.",
+        "pontosDeAtencao": "Telhado e cobertura merecem atenção redobrada: manutenção em telha frágil sem proteção é causa frequente de queda fatal. Trate como trabalho em altura (NR-35)."
+      }
+    },
+    {
+      "id": 9,
+      "codigo": "NR-9",
+      "titulo": "Avaliação e Controle das Exposições Ocupacionais a Agentes Físicos, Químicos e Biológicos",
+      "situacao": "vigente",
+      "resumo": "Manda medir e controlar a exposição a ruído, calor, poeiras, químicos e microrganismos.",
+      "secoes": {
+        "objetivo": "Estabelecer como avaliar quantitativamente as exposições a agentes nocivos e como controlá-las, alimentando o gerenciamento de riscos da NR-1.",
+        "campoDeAplicacao": "Aplica-se a todos os ambientes onde haja exposição a agentes físicos (ruído, calor, vibração), químicos (poeiras, fumos, gases) ou biológicos.",
+        "principaisObrigacoes": [
+          "Identificar os agentes presentes e avaliar a exposição com medições quando necessário.",
+          "Comparar resultados com os limites de tolerância e adotar medidas de controle na fonte.",
+          "Monitorar periodicamente e registrar os resultados no inventário de riscos do PGR."
+        ],
+        "treinamentosEDocumentos": "Exige profissionais capacitados para as avaliações (higiene ocupacional). Documentos: relatórios de avaliação ambiental, laudos de medição e registros de controle adotado.",
+        "pontosDeAtencao": "Medir sem agir não adianta: resultado acima do limite exige controle de engenharia, organização do trabalho e, por último, EPI — nessa ordem de prioridade."
+      }
+    },
+    {
+      "id": 10,
+      "codigo": "NR-10",
+      "titulo": "Segurança em Instalações e Serviços em Eletricidade",
+      "situacao": "vigente",
+      "resumo": "Regras para trabalhar com eletricidade sem choque nem arco elétrico: desligar, travar e sinalizar.",
+      "secoes": {
+        "objetivo": "Proteger quem trabalha direta ou indiretamente com instalações elétricas e serviços em eletricidade contra choque, arco elétrico, incêndio e explosão.",
+        "campoDeAplicacao": "Aplica-se a geração, transmissão, distribuição e consumo de energia elétrica, e a qualquer trabalho próximo a instalações energizadas.",
+        "principaisObrigacoes": [
+          "Desenergizar, bloquear, sinalizar e testar ausência de tensão antes de intervir (procedimento de segurança).",
+          "Só permitir trabalho em eletricidade a profissionais qualificados, habilitados ou capacitados e autorizados.",
+          "Manter prontuário das instalações elétricas e esquemas unifilares atualizados nas empresas abrangidas."
+        ],
+        "treinamentosEDocumentos": "Treinamento específico obrigatório: curso básico de 40 horas e, para alta tensão, complementar de 40 horas, com reciclagem bienal. Documentos: prontuário elétrico, certificados e autorizações formais.",
+        "pontosDeAtencao": "A maioria dos acidentes graves envolve improviso e pressa. Trabalho energizado é exceção justificada, com análise de risco, EPI específico e nunca sozinho em alta tensão."
+      }
+    },
+    {
+      "id": 11,
+      "codigo": "NR-11",
+      "titulo": "Transporte, Movimentação, Armazenagem e Manuseio de Materiais",
+      "situacao": "vigente",
+      "resumo": "Segurança ao mover cargas com empilhadeiras e guindastes e ao armazenar materiais.",
+      "secoes": {
+        "objetivo": "Prevenir acidentes na movimentação de cargas — quedas de material, tombamento de equipamentos e atropelamentos — e garantir armazenagem estável e organizada.",
+        "campoDeAplicacao": "Aplica-se a operações com empilhadeiras, guindastes, pontes rolantes, transportadores contínuos e armazenagem de materiais em geral.",
+        "principaisObrigacoes": [
+          "Usar equipamentos adequados, inspecionados e com capacidade de carga respeitada e sinalizada.",
+          "Só permitir operação por trabalhador treinado e autorizado, com cartão de identificação quando exigido.",
+          "Armazenar materiais de forma estável, sem bloquear saídas, extintores e áreas de circulação."
+        ],
+        "treinamentosEDocumentos": "Operadores de empilhadeira e equipamentos de guindar precisam de treinamento específico e autorização formal. Documentos: registros de inspeção e manutenção dos equipamentos.",
+        "pontosDeAtencao": "Carga suspensa nunca passa sobre pessoas. Delimite a área, use sinaleiro quando a visão for limitada e nunca exceda a capacidade nominal do equipamento."
+      }
+    },
+    {
+      "id": 12,
+      "codigo": "NR-12",
+      "titulo": "Segurança no Trabalho em Máquinas e Equipamentos",
+      "situacao": "vigente",
+      "resumo": "Exige proteções, sensores e paradas de emergência nas máquinas para evitar amputações.",
+      "secoes": {
+        "objetivo": "Garantir que máquinas e equipamentos sejam seguros desde a fabricação até o uso, com proteções fixas e móveis, dispositivos de segurança e parada de emergência.",
+        "campoDeAplicacao": "Aplica-se a máquinas e equipamentos de todos os tipos usados no trabalho, novos e usados, em qualquer ramo de atividade.",
+        "principaisObrigacoes": [
+          "Instalar proteções que impeçam acesso às zonas de perigo, sem possibilidade de burla fácil.",
+          "Manter dispositivos de partida, acionamento e parada seguros, com parada de emergência acessível.",
+          "Fazer manutenção, inspeção e inventário das máquinas, com procedimentos de bloqueio de energia."
+        ],
+        "treinamentosEDocumentos": "Operadores precisam de capacitação específica na máquina que operam. Documentos: inventário de máquinas, registros de manutenção e manuais em português.",
+        "pontosDeAtencao": "Retirar proteção para 'ganhar produção' é a causa clássica de amputação. Proteção removida para manutenção exige bloqueio e etiquetagem das fontes de energia."
+      }
+    },
+    {
+      "id": 13,
+      "codigo": "NR-13",
+      "titulo": "Caldeiras, Vasos de Pressão e Tubulações e Tanques Metálicos de Armazenamento",
+      "situacao": "vigente",
+      "resumo": "Inspeção e operação segura de equipamentos sob pressão, que podem explodir se mal conservados.",
+      "secoes": {
+        "objetivo": "Prevenir explosões e vazamentos em caldeiras, vasos de pressão, tubulações e tanques, por meio de inspeções periódicas, dispositivos de segurança e operação qualificada.",
+        "campoDeAplicacao": "Aplica-se a equipamentos que operam sob pressão acima da atmosférica, classificados por categoria conforme pressão e volume.",
+        "principaisObrigacoes": [
+          "Realizar inspeções de segurança inicial, periódica e extraordinária, com laudo de profissional habilitado.",
+          "Manter válvulas de segurança, manômetros e dispositivos de controle calibrados e funcionando.",
+          "Operar apenas com profissionais capacitados e manter registro de segurança atualizado de cada equipamento."
+        ],
+        "treinamentosEDocumentos": "Operadores de caldeira precisam de treinamento de segurança específico e estágio supervisionado. Documentos: prontuário, registro de segurança, relatórios de inspeção e certificados de calibração.",
+        "pontosDeAtencao": "Equipamento sob pressão sem inspeção em dia deve parar. Vazamento, corrosão ou válvula travada são sinais de risco de explosão — nunca opere 'só mais um pouco'."
+      }
+    },
+    {
+      "id": 14,
+      "codigo": "NR-14",
+      "titulo": "Fornos",
+      "situacao": "vigente",
+      "resumo": "Regras de construção, instalação e operação de fornos industriais, com proteção contra calor.",
+      "secoes": {
+        "objetivo": "Garantir que fornos sejam construídos, instalados e operados sem risco de queimadura, vazamento de gases quentes ou incêndio para os trabalhadores ao redor.",
+        "campoDeAplicacao": "Aplica-se a fornos industriais de qualquer tipo usados em processos produtivos, como cerâmica, metalurgia, vidro e alimentos.",
+        "principaisObrigacoes": [
+          "Construir fornos com materiais refratários adequados e isolamento térmico das superfícies acessíveis.",
+          "Instalar chaminés e sistemas de exaustão que afastem gases e calor dos trabalhadores.",
+          "Sinalizar áreas quentes e manter distâncias seguras de materiais inflamáveis."
+        ],
+        "treinamentosEDocumentos": "Operadores devem ser orientados sobre os riscos térmicos e procedimentos de emergência. Documentos práticos: projeto do forno, registros de manutenção e inspeções periódicas.",
+        "pontosDeAtencao": "Superfície quente sem isolamento nem sinalização causa queimadura grave em encostão acidental. Meça a temperatura de contato e isole ou barre o acesso."
+      }
+    },
+    {
+      "id": 15,
+      "codigo": "NR-15",
+      "titulo": "Atividades e Operações Insalubres",
+      "situacao": "vigente",
+      "resumo": "Define o que é trabalho insalubre, os limites de exposição e o adicional devido.",
+      "secoes": {
+        "objetivo": "Caracterizar atividades que expõem o trabalhador a agentes nocivos acima dos limites toleráveis e fixar o adicional de insalubridade correspondente ao grau do risco.",
+        "campoDeAplicacao": "Aplica-se a trabalhos com ruído, calor, frio, umidade, radiações, agentes químicos e biológicos, entre outros anexos específicos da norma.",
+        "principaisObrigacoes": [
+          "Avaliar as exposições e comparar com os limites de tolerância de cada anexo aplicável.",
+          "Adotar medidas que eliminem ou neutralizem a insalubridade, como proteção coletiva e EPI eficaz.",
+          "Pagar o adicional de insalubridade enquanto a exposição acima do limite persistir."
+        ],
+        "treinamentosEDocumentos": "Não exige treinamento próprio, mas exige laudo técnico de insalubridade elaborado por médico ou engenheiro do trabalho, além das avaliações ambientais da NR-9.",
+        "pontosDeAtencao": "Insalubridade se prova com medição, não com opinião. E atenção: neutralizar de verdade com EPI eficaz pode cessar o adicional, mas exige comprovação rigorosa."
+      }
+    },
+    {
+      "id": 16,
+      "codigo": "NR-16",
+      "titulo": "Atividades e Operações Perigosas",
+      "situacao": "vigente",
+      "resumo": "Define atividades perigosas, como inflamáveis e explosivos, e o adicional de periculosidade.",
+      "secoes": {
+        "objetivo": "Caracterizar atividades com risco acentuado de morte, como trabalho com inflamáveis, explosivos, energia elétrica e segurança patrimonial armada, garantindo o adicional de 30%.",
+        "campoDeAplicacao": "Aplica-se às atividades listadas nos anexos da norma, incluindo motociclistas profissionais e trabalho em áreas de risco definidas.",
+        "principaisObrigacoes": [
+          "Delimitar e sinalizar as áreas de risco e restringir o acesso a quem não precisa estar nelas.",
+          "Pagar o adicional de periculosidade a quem trabalha de forma permanente ou intermitente na área de risco.",
+          "Manter laudo técnico caracterizando as atividades e áreas perigosas do estabelecimento."
+        ],
+        "treinamentosEDocumentos": "Exige capacitação específica conforme a atividade (ex.: NR-10 para eletricidade, NR-20 para inflamáveis). Documento central: laudo de periculosidade atualizado.",
+        "pontosDeAtencao": "Periculosidade não se acumula com insalubridade: o trabalhador opta pelo adicional mais vantajoso. Delimitação errada da área de risco é fonte comum de passivo trabalhista."
+      }
+    },
+    {
+      "id": 17,
+      "codigo": "NR-17",
+      "titulo": "Ergonomia",
+      "situacao": "vigente",
+      "resumo": "Adapta o trabalho ao corpo humano: postura, peso, mobiliário, ritmo e pausas.",
+      "secoes": {
+        "objetivo": "Estabelecer parâmetros para adaptar as condições de trabalho às características psicofisiológicas dos trabalhadores, prevenindo lesões e fadiga.",
+        "campoDeAplicacao": "Aplica-se a toda atividade que envolva levantamento de cargas, mobiliário, equipamentos, ritmo, metas e organização do trabalho, incluindo trabalho com telas.",
+        "principaisObrigacoes": [
+          "Realizar avaliação ergonômica preliminar e, quando necessário, Análise Ergonômica do Trabalho (AET).",
+          "Ajustar postos, cadeiras, bancadas e ferramentas à altura e ao alcance de quem trabalha.",
+          "Organizar pausas, rodízio e ritmo compatíveis com a saúde, especialmente em tarefas repetitivas."
+        ],
+        "treinamentosEDocumentos": "Trabalhadores devem ser orientados sobre postura e uso dos ajustes do posto. Documentos: avaliação ergonômica/AET e registros das melhorias implantadas.",
+        "pontosDeAtencao": "Ergonomia não é só cadeira boa: meta impossível, ritmo acelerado e falta de pausa também adoecem. Ouça quem executa a tarefa antes de concluir a análise."
+      }
+    },
+    {
+      "id": 18,
+      "codigo": "NR-18",
+      "titulo": "Segurança e Saúde no Trabalho na Indústria da Construção",
+      "situacao": "vigente",
+      "resumo": "A norma dos canteiros de obra: andaimes, escavações, quedas e organização do trabalho.",
+      "secoes": {
+        "objetivo": "Prevenir acidentes na construção civil, setor historicamente com muitos acidentes graves, regulando desde o planejamento da obra até instalações temporárias e demolições.",
+        "campoDeAplicacao": "Aplica-se a obras de construção, reforma, demolição, escavação e atividades correlatas, em canteiros de qualquer porte.",
+        "principaisObrigacoes": [
+          "Elaborar o Programa de Gerenciamento de Riscos da obra e comunicar o início da obra quando exigido.",
+          "Proteger contra quedas com guarda-corpos, redes, plataformas e ancoragem para trabalho em altura.",
+          "Garantir instalações sanitárias, vestiário, refeitório e área de vivência em condições dignas."
+        ],
+        "treinamentosEDocumentos": "Treinamentos específicos por função (altura, máquinas, eletricidade) com carga horária definida. Documentos: PGR da obra, registros de treinamento e inspeções de andaimes e equipamentos.",
+        "pontosDeAtencao": "Obra muda todo dia, e o risco muda junto: revise proteções a cada etapa. Queda de altura e soterramento em escavação são os matadores clássicos do setor."
+      }
+    },
+    {
+      "id": 19,
+      "codigo": "NR-19",
+      "titulo": "Explosivos",
+      "situacao": "vigente",
+      "resumo": "Regras para fabricar, armazenar, transportar e usar explosivos com segurança.",
+      "secoes": {
+        "objetivo": "Controlar todas as etapas do trato com explosivos para evitar explosões acidentais, com distâncias de segurança, paióis adequados e pessoal autorizado.",
+        "campoDeAplicacao": "Aplica-se a fabricação, armazenamento, transporte, manuseio e uso de explosivos e acessórios, como em mineração e desmonte de rochas.",
+        "principaisObrigacoes": [
+          "Armazenar explosivos em paióis aprovados, respeitando quantidades máximas e distâncias de segurança.",
+          "Transportar e manusear apenas com pessoal autorizado e procedimentos escritos.",
+          "Manter controle rigoroso de estoque, entrada e saída de material explosivo."
+        ],
+        "treinamentosEDocumentos": "Exige capacitação específica e autorização dos envolvidos, além de licenças dos órgãos competentes. Documentos: licenças, mapas de controle de explosivos e registros de detonação.",
+        "pontosDeAtencao": "Explosivo e detonador nunca viajam nem dormem juntos sem as separações exigidas. Qualquer divergência de estoque deve ser tratada como emergência de segurança."
+      }
+    },
+    {
+      "id": 20,
+      "codigo": "NR-20",
+      "titulo": "Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis",
+      "situacao": "vigente",
+      "resumo": "Prevenção de incêndio e explosão em postos, refinarias e trabalhos com inflamáveis.",
+      "secoes": {
+        "objetivo": "Estabelecer requisitos mínimos para trabalho com inflamáveis e combustíveis, da classificação das instalações ao plano de emergência e resposta a vazamentos.",
+        "campoDeAplicacao": "Aplica-se a extração, produção, armazenamento, transporte e comercialização de inflamáveis e combustíveis, conforme a classe da instalação.",
+        "principaisObrigacoes": [
+          "Classificar a instalação e elaborar análise de riscos e plano de prevenção e controle de vazamentos e incêndio.",
+          "Controlar fontes de ignição e classificar áreas onde pode haver atmosfera explosiva.",
+          "Manter plano de resposta a emergências e equipe treinada para vazamento e incêndio."
+        ],
+        "treinamentosEDocumentos": "Treinamentos por nível (integração, básico, intermediário, avançado) conforme a função e a classe da instalação. Documentos: prontuário da instalação, análises de risco e registros de treinamento.",
+        "pontosDeAtencao": "Vapor de combustível não se vê e pega fogo longe do vazamento. Aterramento, ventilação e proibição de celular e faísca na área classificada são inegociáveis."
+      }
+    },
+    {
+      "id": 21,
+      "codigo": "NR-21",
+      "titulo": "Trabalhos a Céu Aberto",
+      "situacao": "vigente",
+      "resumo": "Proteção de quem trabalha ao ar livre: abrigo, água, sol, chuva e animais peçonhentos.",
+      "secoes": {
+        "objetivo": "Garantir condições mínimas para trabalhadores expostos ao tempo, protegendo contra intempéries, insolação e outros riscos do ambiente externo.",
+        "campoDeAplicacao": "Aplica-se a atividades realizadas ao ar livre, como construção, agricultura, manutenção de vias e serviços externos em geral.",
+        "principaisObrigacoes": [
+          "Fornecer abrigo contra chuva e sol, mesmo que rústico, nos locais de trabalho a céu aberto.",
+          "Garantir água potável fresca e proteção contra insolação excessiva, calor e frio.",
+          "Proteger contra animais peçonhentos e adotar medidas para trabalhos em áreas alagadas ou pantanosas."
+        ],
+        "treinamentosEDocumentos": "Orientação sobre hidratação, sinais de insolação e animais peçonhentos é essencial. Documentos práticos: registros de fornecimento de água, abrigos e EPIs como chapéu e protetor solar.",
+        "pontosDeAtencao": "Calor extremo mata: organize pausas na sombra, água perto e atenção a tontura e náusea. Trabalho sob tempestade com raios deve ser interrompido."
+      }
+    },
+    {
+      "id": 22,
+      "codigo": "NR-22",
+      "titulo": "Segurança e Saúde Ocupacional na Mineração",
+      "situacao": "vigente",
+      "resumo": "Segurança nas minas a céu aberto e subterrâneas: ventilação, poeira e desmoronamento.",
+      "secoes": {
+        "objetivo": "Proteger trabalhadores da mineração contra desmoronamentos, poeiras minerais, gases, explosões e acidentes com máquinas pesadas e explosivos.",
+        "campoDeAplicacao": "Aplica-se a minas subterrâneas, a céu aberto, garimpos legalizados, beneficiamento mineral e atividades de apoio à mineração.",
+        "principaisObrigacoes": [
+          "Elaborar e cumprir o Programa de Gerenciamento de Riscos da mineração, com mapas e planos atualizados.",
+          "Garantir ventilação adequada, controle de poeira e monitoramento de gases nas frentes de trabalho.",
+          "Manter plano de emergência e salvamento, com rotas de fuga e equipes de resgate treinadas."
+        ],
+        "treinamentosEDocumentos": "Treinamentos específicos por função e riscos da mina, com reciclagem periódica. Documentos: PGR da mineração, mapas de mina, registros de monitoramento ambiental e de inspeções.",
+        "pontosDeAtencao": "Sílica e poeira mineral causam doença pulmonar irreversível: controle na fonte e respirador adequado são vitais. Nunca entre em área interditada por risco geotécnico."
+      }
+    },
+    {
+      "id": 23,
+      "codigo": "NR-23",
+      "titulo": "Proteção Contra Incêndios",
+      "situacao": "vigente",
+      "resumo": "Exige saídas de emergência, extintores, alarmes e treinamento para evacuação segura.",
+      "secoes": {
+        "objetivo": "Garantir que todos consigam sair do local em caso de incêndio e que haja meios de combater o fogo no início, antes que ele se espalhe.",
+        "campoDeAplicacao": "Aplica-se a todos os locais de trabalho, complementando as exigências do Corpo de Bombeiros de cada estado.",
+        "principaisObrigacoes": [
+          "Manter saídas de emergência desobstruídas, sinalizadas e com abertura no sentido da fuga.",
+          "Instalar extintores adequados ao risco, inspecionados e com acesso livre, além de alarme quando exigido.",
+          "Treinar os trabalhadores para uso dos extintores e abandono do local, com simulados periódicos."
+        ],
+        "treinamentosEDocumentos": "Treinamento de prevenção e combate a incêndio para os trabalhadores, além de brigada quando exigida pela legislação estadual. Documentos: plano de emergência, registros de inspeção de extintores e de simulados.",
+        "pontosDeAtencao": "Extintor vencido ou saída trancada transformam princípio de incêndio em tragédia. Rota de fuga é sagrada: nada de caixas, cadeados ou material bloqueando."
+      }
+    },
+    {
+      "id": 24,
+      "codigo": "NR-24",
+      "titulo": "Condições Sanitárias e de Conforto nos Locais de Trabalho",
+      "situacao": "vigente",
+      "resumo": "Banheiros, vestiários, refeitório, água potável e alojamento em condições dignas.",
+      "secoes": {
+        "objetivo": "Assegurar higiene e conforto mínimos: instalações sanitárias, vestiários, locais para refeição, água potável e, quando houver, alojamentos adequados.",
+        "campoDeAplicacao": "Aplica-se a todos os locais de trabalho, com dimensionamento conforme o número de trabalhadores e o tipo de atividade.",
+        "principaisObrigacoes": [
+          "Manter banheiros limpos, ventilados, com papel, sabão e dimensionados para o efetivo.",
+          "Fornecer água potável em quantidade suficiente, com copos individuais ou bebedouros higiênicos.",
+          "Disponibilizar vestiário com armários e local adequado para refeições, quando exigidos."
+        ],
+        "treinamentosEDocumentos": "Não prevê treinamento específico. Documentos práticos: registros de limpeza e manutenção das instalações e análise de potabilidade da água quando aplicável.",
+        "pontosDeAtencao": "Banheiro sujo e sem papel é infração e também desrespeito. A norma detalha quantidades por trabalhador — confira o dimensionamento antes de reformar ou ampliar."
+      }
+    },
+    {
+      "id": 25,
+      "codigo": "NR-25",
+      "titulo": "Resíduos Industriais",
+      "situacao": "vigente",
+      "resumo": "Como tratar, armazenar e descartar resíduos da indústria sem contaminar pessoas nem ambiente.",
+      "secoes": {
+        "objetivo": "Regular o destino dos resíduos gerados na indústria, evitando exposição dos trabalhadores e contaminação do solo, da água e do ar.",
+        "campoDeAplicacao": "Aplica-se a empresas que geram resíduos sólidos, líquidos ou gasosos em seus processos, especialmente os perigosos ou tóxicos.",
+        "principaisObrigacoes": [
+          "Tratar e dispor os resíduos de forma que não ofereçam risco à saúde dos trabalhadores.",
+          "Armazenar resíduos perigosos em locais adequados, identificados e afastados de áreas de circulação.",
+          "Não lançar resíduos tóxicos em rede de esgoto ou corpo d'água sem tratamento prévio."
+        ],
+        "treinamentosEDocumentos": "Trabalhadores que lidam com resíduos devem ser orientados sobre os riscos e EPIs necessários. Documentos: inventário de resíduos, manifestos de transporte e licenças ambientais.",
+        "pontosDeAtencao": "Resíduo industrial mal armazenado vira acidente químico e crime ambiental. Rotule tudo, separe incompatíveis e nunca misture resíduo perigoso com lixo comum."
+      }
+    },
+    {
+      "id": 26,
+      "codigo": "NR-26",
+      "titulo": "Sinalização de Segurança",
+      "situacao": "vigente",
+      "resumo": "Cores, placas e rótulos que avisam sobre perigos em tubulações, químicos e áreas de risco.",
+      "secoes": {
+        "objetivo": "Padronizar cores e sinais para identificar rapidamente perigos: tubulações, equipamentos, áreas restritas e produtos químicos perigosos.",
+        "campoDeAplicacao": "Aplica-se a todos os locais de trabalho, com atenção especial a indústrias com tubulações, tanques e produtos químicos.",
+        "principaisObrigacoes": [
+          "Pintar tubulações nas cores padronizadas conforme o fluido que conduzem.",
+          "Rotular produtos químicos com nome, pictogramas de perigo e informações de segurança (FISPQ disponível).",
+          "Sinalizar áreas de risco, rotas de fuga e equipamentos de emergência de forma visível."
+        ],
+        "treinamentosEDocumentos": "Trabalhadores devem ser orientados sobre o significado das cores e placas. Documentos: Fichas de Informação de Segurança de Produtos Químicos (FISPQ) acessíveis a quem usa os produtos.",
+        "pontosDeAtencao": "Produto químico em garrafa sem rótulo é acidente esperando acontecer. Nunca transfira químico para embalagem de alimento e mantenha a FISPQ ao alcance."
+      }
+    },
+    {
+      "id": 27,
+      "codigo": "NR-27",
+      "titulo": "Registro Profissional do Técnico de Segurança do Trabalho",
+      "situacao": "revogada",
+      "resumo": "Tratava do registro profissional do técnico de segurança. Foi revogada.",
+      "secoes": {
+        "objetivo": "Originalmente, regulava o registro do técnico de segurança do trabalho no órgão competente para exercício da profissão.",
+        "campoDeAplicacao": "Não se aplica mais como norma regulamentadora: foi revogada. A profissão segue regulada por legislação própria e pelo sistema de registro profissional vigente.",
+        "principaisObrigacoes": [
+          "Nenhuma obrigação atual decorre desta norma revogada.",
+          "Empresas devem verificar a habilitação do técnico de segurança pelos meios oficiais atuais.",
+          "As atribuições do profissional no SESMT seguem a NR-4."
+        ],
+        "treinamentosEDocumentos": "Não há treinamentos nem documentos exigidos por esta norma. Para atuar, o técnico precisa de formação reconhecida e registro conforme a legislação profissional atual.",
+        "pontosDeAtencao": "Material antigo pode citar a NR-27 como vigente. Ao contratar ou conferir registro, use os canais oficiais atuais do Ministério do Trabalho."
+      }
+    },
+    {
+      "id": 28,
+      "codigo": "NR-28",
+      "titulo": "Fiscalização e Penalidades",
+      "situacao": "vigente",
+      "resumo": "Como a fiscalização do trabalho autua e multa empresas que descumprem as normas.",
+      "secoes": {
+        "objetivo": "Definir procedimentos de fiscalização, prazos para correção de irregularidades e critérios de cálculo das multas por infração às NRs.",
+        "campoDeAplicacao": "Aplica-se a todas as empresas fiscalizadas quanto à segurança e saúde no trabalho, em qualquer ramo e porte.",
+        "principaisObrigacoes": [
+          "Atender à fiscalização, apresentar documentos e permitir acesso aos locais de trabalho.",
+          "Corrigir irregularidades nos prazos concedidos, que variam conforme a gravidade e a complexidade.",
+          "Pagar ou recorrer das multas dentro dos prazos legais, sem deixar de corrigir o problema."
+        ],
+        "treinamentosEDocumentos": "Não exige treinamento, mas exige organização documental: PGR, PCMSO, atas de CIPA, fichas de EPI e certificados sempre acessíveis para apresentação ao fiscal.",
+        "pontosDeAtencao": "Multa é calculada por item infringido e número de empregados expostos — pode ficar muito cara. Corrigir rápido e documentar costuma reduzir o prejuízo."
+      }
+    },
+    {
+      "id": 29,
+      "codigo": "NR-29",
+      "titulo": "Segurança e Saúde no Trabalho Portuário",
+      "situacao": "vigente",
+      "resumo": "Segurança de quem trabalha em portos: carga e descarga de navios e movimentação de contêineres.",
+      "secoes": {
+        "objetivo": "Proteger trabalhadores portuários contra quedas, esmagamentos, atropelamentos por máquinas e outros riscos da operação de navios e terminais.",
+        "campoDeAplicacao": "Aplica-se a operações portuárias dentro e fora do porto organizado, incluindo trabalhadores avulsos e empregados de operadores portuários.",
+        "principaisObrigacoes": [
+          "Elaborar plano de controle de emergências e garantir atendimento médico e resgate no porto.",
+          "Sinalizar áreas de operação, rotas de pedestres e zonas de exclusão de máquinas.",
+          "Garantir equipamentos de guindar inspecionados e operadores capacitados e autorizados."
+        ],
+        "treinamentosEDocumentos": "Treinamentos específicos por função portuária, incluindo segurança nas operações e emergência. Documentos: planos de emergência, registros de inspeção de equipamentos e de treinamentos.",
+        "pontosDeAtencao": "Contêiner suspenso e máquina em movimento não perdoam distração. Pedestre em área de operação só em rota sinalizada e com colete de alta visibilidade."
+      }
+    },
+    {
+      "id": 30,
+      "codigo": "NR-30",
+      "titulo": "Segurança e Saúde no Trabalho Aquaviário",
+      "situacao": "vigente",
+      "resumo": "Proteção de tripulantes de embarcações: convés, máquinas, salvamento e vida a bordo.",
+      "secoes": {
+        "objetivo": "Garantir condições seguras de trabalho e de vida a bordo de embarcações comerciais, da prevenção de quedas ao mar ao atendimento médico de emergência.",
+        "campoDeAplicacao": "Aplica-se a embarcações comerciais nacionais e estrangeiras em águas jurisdicionais brasileiras, conforme o tipo de navegação.",
+        "principaisObrigacoes": [
+          "Manter equipamentos de salvatagem, combate a incêndio e comunicação em condições de uso imediato.",
+          "Garantir alojamentos, alimentação e água potável adequados para a tripulação.",
+          "Realizar exercícios periódicos de abandono e emergência com toda a tripulação."
+        ],
+        "treinamentosEDocumentos": "Tripulantes precisam de certificação marítima e treinamentos de segurança e sobrevivência. Documentos: certificados da embarcação e da tripulação, registros de exercícios e manutenção.",
+        "pontosDeAtencao": "No mar, socorro demora: prevenção e treinamento de emergência são a diferença entre susto e tragédia. Colete salva-vidas acessível e em bom estado é item crítico."
+      }
+    },
+    {
+      "id": 31,
+      "codigo": "NR-31",
+      "titulo": "Segurança e Saúde no Trabalho na Agricultura, Pecuária, Silvicultura, Exploração Florestal e Aquicultura",
+      "situacao": "vigente",
+      "resumo": "A norma do campo: máquinas agrícolas, agrotóxicos, animais e moradia rural.",
+      "secoes": {
+        "objetivo": "Proteger trabalhadores rurais contra os riscos típicos do campo: máquinas, agrotóxicos, animais, calor, ferramentas cortantes e condições precárias de moradia e transporte.",
+        "campoDeAplicacao": "Aplica-se a atividades agrícolas, pecuárias, florestais e de aquicultura, incluindo empregados de fazendas, sítios e empresas do agronegócio.",
+        "principaisObrigacoes": [
+          "Fornecer EPI e treinamento para aplicação de agrotóxicos, respeitando intervalos de reentrada nas áreas tratadas.",
+          "Manter máquinas agrícolas com proteções, especialmente na tomada de força e partes móveis.",
+          "Garantir água potável, instalações sanitárias, abrigo e transporte seguro dos trabalhadores."
+        ],
+        "treinamentosEDocumentos": "Aplicadores de agrotóxicos e operadores de máquinas precisam de capacitação específica. Documentos: registros de treinamento, fichas de EPI e controle de aplicação de defensivos.",
+        "pontosDeAtencao": "Intoxicação por agrotóxico e acidente com trator estão entre os maiores riscos do campo. Nunca transporte trabalhador em carroceria improvisada ou sobre carga."
+      }
+    },
+    {
+      "id": 32,
+      "codigo": "NR-32",
+      "titulo": "Segurança e Saúde no Trabalho em Serviços de Saúde",
+      "situacao": "vigente",
+      "resumo": "Proteção de quem trabalha em hospitais e clínicas contra sangue, agulhas e radiação.",
+      "secoes": {
+        "objetivo": "Prevenir acidentes e doenças em profissionais de saúde expostos a material biológico, produtos químicos, radiação ionizante e riscos ergonômicos do cuidado ao paciente.",
+        "campoDeAplicacao": "Aplica-se a hospitais, clínicas, laboratórios, consultórios e qualquer serviço de saúde, público ou privado.",
+        "principaisObrigacoes": [
+          "Elaborar plano de prevenção de riscos com agentes biológicos, identificando quem está exposto.",
+          "Usar materiais perfurocortantes com dispositivo de segurança e descartar em coletores adequados, sem reencapar agulhas.",
+          "Garantir vacinação, EPI e atendimento imediato em caso de exposição a sangue ou fluidos."
+        ],
+        "treinamentosEDocumentos": "Capacitação inicial e anual sobre riscos biológicos e uso de EPI. Documentos: plano de prevenção, registros de vacinação, de acidentes com perfurocortantes e de treinamentos.",
+        "pontosDeAtencao": "Acidente com agulha exige atendimento imediato, nas primeiras horas, para profilaxia. Reencapar agulha com as mãos é proibido e continua causando infecções evitáveis."
+      }
+    },
+    {
+      "id": 33,
+      "codigo": "NR-33",
+      "titulo": "Segurança e Saúde nos Trabalhos em Espaços Confinados",
+      "situacao": "vigente",
+      "resumo": "Regras rígidas para entrar em tanques e silos: medir o ar, vigia fora e plano de resgate.",
+      "secoes": {
+        "objetivo": "Evitar mortes por falta de oxigênio, gases tóxicos ou soterramento em espaços confinados, onde o resgate é difícil e o erro costuma ser fatal.",
+        "campoDeAplicacao": "Aplica-se a tanques, silos, galerias, poços, tubulações e qualquer espaço não projetado para ocupação contínua, com entrada e saída limitadas.",
+        "principaisObrigacoes": [
+          "Emitir Permissão de Entrada e Trabalho (PET) antes de cada entrada, com avaliação da atmosfera.",
+          "Manter vigia do lado de fora durante todo o trabalho, em comunicação com os entrantes.",
+          "Garantir ventilação, monitoramento contínuo do ar e plano de resgate com equipamentos prontos."
+        ],
+        "treinamentosEDocumentos": "Treinamento específico obrigatório para trabalhadores, vigias e supervisores, com reciclagem anual e simulado de resgate. Documentos: PET de cada entrada, cadastros de espaços e registros de treinamento.",
+        "pontosDeAtencao": "A maioria das mortes em espaço confinado é de quem tenta resgatar sem equipamento. Sem medir o ar e sem vigia, ninguém entra — nem 'rapidinho'."
+      }
+    },
+    {
+      "id": 34,
+      "codigo": "NR-34",
+      "titulo": "Condições e Meio Ambiente de Trabalho na Indústria da Construção, Reparação e Desmonte Naval",
+      "situacao": "vigente",
+      "resumo": "Segurança em estaleiros: soldagem, trabalho a quente e movimentação de cargas em navios.",
+      "secoes": {
+        "objetivo": "Proteger trabalhadores da indústria naval contra incêndio, explosão, quedas, espaços confinados e riscos de soldagem e corte em embarcações.",
+        "campoDeAplicacao": "Aplica-se a estaleiros e empresas de construção, reparação e desmonte de embarcações e estruturas navais.",
+        "principaisObrigacoes": [
+          "Controlar trabalho a quente com permissão específica, vigilância contra incêndio e medição de gases.",
+          "Garantir acesso seguro a bordo, iluminação, ventilação e comunicação entre equipes.",
+          "Planejar movimentação de cargas pesadas e trabalhos simultâneos que possam se interferir."
+        ],
+        "treinamentosEDocumentos": "Capacitação específica por função e riscos, incluindo trabalho a quente e espaços confinados. Documentos: permissões de trabalho, análises de risco e registros de treinamento e inspeção.",
+        "pontosDeAtencao": "Navio em reparo concentra tanque com resíduo inflamável e faísca de solda: a combinação já causou explosões fatais. Medir atmosfera antes e durante é obrigatório."
+      }
+    },
+    {
+      "id": 35,
+      "codigo": "NR-35",
+      "titulo": "Trabalho em Altura",
+      "situacao": "vigente",
+      "resumo": "Tudo sobre trabalhar acima de 2 metros: cinto, ancoragem, treinamento e resgate.",
+      "secoes": {
+        "objetivo": "Prevenir quedas de altura, uma das maiores causas de morte no trabalho, regulando planejamento, equipamentos, ancoragem e resgate.",
+        "campoDeAplicacao": "Aplica-se a qualquer trabalho executado acima de 2 metros do nível inferior onde haja risco de queda: telhados, andaimes, torres, fachadas e mais.",
+        "principaisObrigacoes": [
+          "Realizar análise de risco e, quando aplicável, emitir Permissão de Trabalho antes da atividade.",
+          "Usar sistema de proteção contra quedas completo: cinto paraquedista, talabarte ou trava-quedas e ponto de ancoragem certificado.",
+          "Garantir supervisão, inspeção dos equipamentos antes do uso e plano de resgate testado."
+        ],
+        "treinamentosEDocumentos": "Treinamento teórico e prático de no mínimo 8 horas, com reciclagem bienal ou após afastamento. Documentos: certificados, análise de risco, permissões de trabalho e inspeções de EPI e ancoragem.",
+        "pontosDeAtencao": "Cinto sem ancoragem correta não salva ninguém. Verifique o ponto de ancoragem, a distância de queda livre e nunca trabalhe em altura sozinho ou sob chuva e vento forte."
+      }
+    },
+    {
+      "id": 36,
+      "codigo": "NR-36",
+      "titulo": "Segurança e Saúde no Trabalho em Empresas de Abate e Processamento de Carnes e Derivados",
+      "situacao": "vigente",
+      "resumo": "Proteção em frigoríficos: ritmo de esteira, facas, frio intenso e pausas contra lesões.",
+      "secoes": {
+        "objetivo": "Prevenir lesões por esforço repetitivo, cortes e doenças pelo frio em trabalhadores de abate e processamento de carnes, setor de ritmo intenso e tarefas repetitivas.",
+        "campoDeAplicacao": "Aplica-se a frigoríficos e empresas de abate e processamento de carnes e derivados de qualquer espécie animal.",
+        "principaisObrigacoes": [
+          "Adequar ritmo, mobiliário e ferramentas e conceder pausas psicofisiológicas distribuídas na jornada.",
+          "Controlar exposição ao frio com vestimenta adequada, pausas térmicas e monitoramento da temperatura.",
+          "Proteger contra cortes com luvas de malha de aço quando aplicável e manutenção das facas."
+        ],
+        "treinamentosEDocumentos": "Treinamentos sobre riscos da função, uso de EPI e prevenção de lesões. Documentos: análise ergonômica, registros de pausas, de temperatura dos ambientes e de treinamentos.",
+        "pontosDeAtencao": "Dor em punho, ombro e coluna é sinal de alerta, não 'normal do serviço'. Pausa concedida no papel mas impossível de fazer na prática continua gerando lesão e autuação."
+      }
+    },
+    {
+      "id": 37,
+      "codigo": "NR-37",
+      "titulo": "Segurança e Saúde em Plataformas de Petróleo",
+      "situacao": "vigente",
+      "resumo": "Segurança em plataformas offshore: embarque, alojamento, emergência e hidrocarbonetos.",
+      "secoes": {
+        "objetivo": "Proteger trabalhadores em plataformas de petróleo, onde se vive e trabalha embarcado, com riscos de incêndio, explosão, queda no mar e emergência de abandono.",
+        "campoDeAplicacao": "Aplica-se a plataformas e instalações de apoio à exploração e produção de petróleo e gás no mar, incluindo prestadores de serviço embarcados.",
+        "principaisObrigacoes": [
+          "Manter planos de emergência, abandono e resgate, com exercícios periódicos e embarcações salva-vidas prontas.",
+          "Controlar trabalhos com hidrocarbonetos, espaços confinados e atividades simultâneas com permissões formais.",
+          "Garantir alojamento, alimentação, assistência médica e comunicação adequados durante o embarque."
+        ],
+        "treinamentosEDocumentos": "Treinamentos obrigatórios de segurança offshore, sobrevivência no mar e emergência, além dos específicos da função. Documentos: permissões de trabalho, registros de exercícios e certificados da tripulação.",
+        "pontosDeAtencao": "Em plataforma, emergência não espera: conheça sua rota de fuga, seu bote e seu ponto de encontro desde o primeiro dia. Álcool e drogas são proibidos a bordo."
+      }
+    },
+    {
+      "id": 38,
+      "codigo": "NR-38",
+      "titulo": "Segurança e Saúde no Trabalho nas Atividades de Limpeza Urbana e Manejo de Resíduos Sólidos",
+      "situacao": "vigente",
+      "resumo": "Proteção de garis e coletores: trânsito, cortes com vidro e seringas, esforço e higiene.",
+      "secoes": {
+        "objetivo": "Proteger trabalhadores da limpeza urbana contra atropelamentos, cortes, agentes biológicos, esforço físico e exposição ao sol e à chuva.",
+        "campoDeAplicacao": "Aplica-se a coleta de lixo, varrição, capina, limpeza de vias e manejo de resíduos sólidos urbanos, por empresas públicas ou contratadas.",
+        "principaisObrigacoes": [
+          "Fornecer uniforme de alta visibilidade, luvas resistentes a corte e demais EPIs conforme a tarefa.",
+          "Organizar rotas e pontos de apoio com água, sanitário e local para refeição e troca de roupa.",
+          "Treinar sobre trânsito, materiais perfurocortantes no lixo e higiene após o trabalho."
+        ],
+        "treinamentosEDocumentos": "Capacitação sobre riscos da atividade, trânsito e agentes biológicos, com vacinação recomendada em dia. Documentos: registros de treinamento, entrega de EPI e controle de vacinação quando aplicável.",
+        "pontosDeAtencao": "Vidro quebrado e seringa descartados no lixo comum cortam quem coleta. Luva adequada e nunca comprimir sacos contra o corpo: esse gesto causa muitos acidentes."
+      }
+    }
+  ]
+}

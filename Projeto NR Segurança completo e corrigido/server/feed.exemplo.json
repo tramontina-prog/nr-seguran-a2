@@ -1,0 +1,271 @@
+{
+  "geradoEm": "2026-12-30T06:32:45Z",
+  "normas": [
+    {
+      "id": 1,
+      "titulo": "DISPOSIÇÕES GERAIS E GERENCIAMENTO DE RISCOS OCUPACIONAIS",
+      "situacao": "vigente",
+      "hash": "d9c97b1c0a517bccf282a923553a105515d35e3a71f1584e57e1507df29f8a7a",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 2,
+      "titulo": "INSPEÇÃO PRÉVIA",
+      "situacao": "revogada",
+      "hash": "db5ed0521867568a722f0fc184c4ce3276f737c239fcc5919dd92a09f7672003",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 3,
+      "titulo": "EMBARGO E INTERDIÇÃO",
+      "situacao": "vigente",
+      "hash": "184e941476632fd929604f644d78a297caa3a307e26af242b2e99b3aee320654",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 4,
+      "titulo": "SERVIÇOS ESPECIALIZADOS EM SEGURANÇA E EM MEDICINA DO TRABALHO",
+      "situacao": "vigente",
+      "hash": "c32b5bd8beb3cb62ea58f254cc0f0eb7b405efd23af921364a4381283a1fc5b0",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 5,
+      "titulo": "COMISSÃO INTERNA DE PREVENÇÃO DE ACIDENTES E DE ASSÉDIO",
+      "situacao": "vigente",
+      "hash": "3d21fb07c5df0880215da0c9aa22f286738040c52613ebd3d08404120b13df69",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 6,
+      "titulo": "EQUIPAMENTO DE PROTEÇÃO INDIVIDUAL - EPI",
+      "situacao": "vigente",
+      "hash": "25cdd41f3ec95603102dda301a40dad88e58346e6cffc9d703106eb8cfde630b",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 7,
+      "titulo": "PROGRAMA DE CONTROLE MÉDICO DE SAÚDE OCUPACIONAL",
+      "situacao": "vigente",
+      "hash": "32c94c3a9b0d3a70eec20c84cf46f90ad698b7da9220e75e45821245de2a5c63",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 8,
+      "titulo": "EDIFICAÇÕES",
+      "situacao": "vigente",
+      "hash": "70a800e674f2d9a17eee6f286c36e7f7c0e004c798a4031545d91c7b3f0010f2",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 9,
+      "titulo": "AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS, QUÍMICOS E BIOLÓGICOS",
+      "situacao": "vigente",
+      "hash": "84f2025fc6a9f88ed05abbdfda01ceb1dd0b00f532992bbc7cf5e157e556ab2b",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 10,
+      "titulo": "SEGURANÇA EM INSTALAÇÕES E SERVIÇOS EM ELETRICIDADE",
+      "situacao": "vigente",
+      "hash": "a6941ac67b18607d64022429b5df622997914fdcd497334420d00e7bb6184e93",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 11,
+      "titulo": "TRANSPORTE, MOVIMENTAÇÃO, ARMAZENAGEM E MANUSEIO DE MATERIAIS",
+      "situacao": "vigente",
+      "hash": "e6fbdac35fcbe609bcbef6bdc8010a18468be6144d3b3fcb857242342ff3dea6",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 12,
+      "titulo": "SEGURANÇA NO TRABALHO EM MÁQUINAS E EQUIPAMENTOS",
+      "situacao": "vigente",
+      "hash": "96e351161f8f2b4aae17e0a6edafdf6c06674f53c6475e9e1dcd44dfa299b1a9",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 13,
+      "titulo": "CALDEIRAS, VASOS DE PRESSÃO E TUBULAÇÕES E TANQUES METÁLICOS DE ARMAZENAMENTO",
+      "situacao": "vigente",
+      "hash": "1fc54fd844d64a1b3fecf9443d2b26597708c087a43a6b012fde9118a11068b3",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 14,
+      "titulo": "FORNOS",
+      "situacao": "vigente",
+      "hash": "febc8743430aeaa25ddb2de1dde16b9724811ebab7b78405d3d1b217082084e8",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 15,
+      "titulo": "ATIVIDADES E OPERAÇÕES INSALUBRES",
+      "situacao": "vigente",
+      "hash": "f457b5d1d0a90593cfed218dff50180393d5c653ef166b1898b915e20db8f773",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 16,
+      "titulo": "ATIVIDADES E OPERAÇÕES PERIGOSAS",
+      "situacao": "vigente",
+      "hash": "c9ae350b548772b235e646b5d92c352e5b8c884ef8b209b77ecc2383a48f7199",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 17,
+      "titulo": "ERGONOMIA",
+      "situacao": "vigente",
+      "hash": "2d91bc0f74461ea3f2d34f9d3f6ba20645064bff3555d8a2a259c79be69bc166",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 18,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO NA INDÚSTRIA DA CONSTRUÇÃO",
+      "situacao": "vigente",
+      "hash": "7a20fe0c7d7e24abf61072ff45b3c653a6b6441063e98e313f7e8abcc95f4103",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 19,
+      "titulo": "EXPLOSIVOS",
+      "situacao": "vigente",
+      "hash": "068ea832a676470ac4eb918f56847bdb590bde0f41dd9fbf21934bdabe18d439",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 20,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO COM INFLAMÁVEIS E COMBUSTÍVEIS",
+      "situacao": "vigente",
+      "hash": "e178f79f0f4c69f910a2d704f7643e63c463c30271c09c7d11e99b2c693b1f0a",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 21,
+      "titulo": "TRABALHOS A CÉU ABERTO",
+      "situacao": "vigente",
+      "hash": "0d90c9eaa393456c1b0121b681219e14a1b5579f12ec8b5e6a513c7b6e100a7b",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 22,
+      "titulo": "SEGURANÇA E SAÚDE OCUPACIONAL NA MINERAÇÃO",
+      "situacao": "vigente",
+      "hash": "fc4f7e3e6c6649d129a08c4031d3329418ef53abc7190b572d2e5a502b404a31",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 23,
+      "titulo": "PROTEÇÃO CONTRA INCÊNDIOS",
+      "situacao": "vigente",
+      "hash": "52bd7ebe129f1c4602102a83cfcd02e973f6a86db80bed3a092e078b34585b6b",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 24,
+      "titulo": "CONDIÇÕES SANITÁRIAS E DE CONFORTO NOS LOCAIS DE TRABALHO",
+      "situacao": "vigente",
+      "hash": "3ca436328a4b4f06cd1554002d5a0a1ebe0275c8639e6eff940df5adb6d28cb2",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 25,
+      "titulo": "RESÍDUOS INDUSTRIAIS",
+      "situacao": "vigente",
+      "hash": "8f585a858dec9b0955ddb992a2aa28767f28729f8d5a8bbd2c4a71a1c9f08b92",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 26,
+      "titulo": "SINALIZAÇÃO DE SEGURANÇA",
+      "situacao": "vigente",
+      "hash": "c8eeae8a5e42ca56a171704356374e84efbb466805bcbac0d66583add13c1ed6",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 27,
+      "titulo": "REGISTRO PROFISSIONAL DO TÉCNICO DE SEGURANÇA DO TRABALHO",
+      "situacao": "revogada",
+      "hash": "8d0184c1de008edf0fa21c88638822f42ae90ca856405f6432cc62c40bb10493",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 28,
+      "titulo": "FISCALIZAÇÃO E PENALIDADES",
+      "situacao": "vigente",
+      "hash": "7b9996316f0957918df5cf5259ee8a4557cf25631182ea048ed65cf17a07918f",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 29,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO PORTUÁRIO",
+      "situacao": "vigente",
+      "hash": "270e9a36faaee04a502edc8e792c5de505237ae651dafe2233e954401b1000f2",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 30,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO AQUAVIÁRIO",
+      "situacao": "vigente",
+      "hash": "fddc7ac7b58e8bb08ef49057301997b6d86122014dba6d5c39527fbd34d2590d",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 31,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO NA AGRICULTURA, PECUÁRIA, SILVICULTURA, EXPLORAÇÃO FLORESTAL E AQUICULTURA",
+      "situacao": "vigente",
+      "hash": "5b533388a6f6f1816f0904290c9f860045f68b7bd7d20bab0874cb558e7e8c9b",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 32,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO EM SERVIÇOS DE SAÚDE",
+      "situacao": "vigente",
+      "hash": "3a8c5bb3828b2ec83df2a78e0c1ca409e718ebf89190c244bfaba59c0d41a251",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 33,
+      "titulo": "SEGURANÇA E SAÚDE NOS TRABALHOS EM ESPAÇOS CONFINADOS",
+      "situacao": "vigente",
+      "hash": "0fc2c229e63e149b4f3147746e33d5730dde79de186c0fb7f4b37d38649b5dcc",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 34,
+      "titulo": "CONDIÇÕES E MEIO AMBIENTE DE TRABALHO NA INDÚSTRIA DA CONSTRUÇÃO, REPARAÇÃO E DESMONTE NAVAL",
+      "situacao": "vigente",
+      "hash": "695a4a10016917fd0e7c0191de64ef0c11a2f872977065d736e23d7aba4bc2db",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 35,
+      "titulo": "TRABALHO EM ALTURA",
+      "situacao": "vigente",
+      "hash": "6ff175c2c1c5953bcb3ff1e74f7ab209b12e200301fd60204c42d11a4ccd458a",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 36,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO EM EMPRESAS DE ABATE E PROCESSAMENTO DE CARNES E DERIVADOS",
+      "situacao": "vigente",
+      "hash": "b36d49feef733b221b4f72d3a2bc8f7605244bd6f2eab6703292b34d2e25700a",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 37,
+      "titulo": "SEGURANÇA E SAÚDE EM PLATAFORMAS DE PETRÓLEO",
+      "situacao": "vigente",
+      "hash": "fdda93dd2990a0289f107282ec0bed9fb2fd1aa54770719c2b514d4a47a7aff3",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    },
+    {
+      "id": 38,
+      "titulo": "SEGURANÇA E SAÚDE NO TRABALHO NAS ATIVIDADES DE LIMPEZA URBANA E MANEJO DE RESÍDUOS SÓLIDOS",
+      "situacao": "vigente",
+      "hash": "394cfa3dcdc49a55c3b59014b66d7ac264969312fd70786fa645393edc047f75",
+      "atualizadoEm": "2026-12-30T06:32:45Z"
+    }
+  ]
+}

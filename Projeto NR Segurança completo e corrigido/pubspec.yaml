@@ -1,0 +1,32 @@
+name: nr_seguranca
+description: "NR Segurança — Normas Regulamentadoras de segurança do trabalho, com assistente offline e notificações de atualização por norma."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  # Baixar o feed.json de atualizações gerado pelo server/monitor_nrs.py
+  http: ^1.7.0
+  # Guardar normas seguidas e hashes conhecidos no aparelho
+  shared_preferences: ^2.5.6
+  # Notificações locais (iOS, macOS, Windows, Android, Linux)
+  flutter_local_notifications: ^23.2.0
+  # Abrir o texto oficial no gov.br e o Muse no navegador
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/nrs.json
+    - assets/icon/app_icon.png
