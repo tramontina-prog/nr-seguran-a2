@@ -27,9 +27,6 @@ jobs:
   windows:
     name: Windows (.exe)
     runs-on: windows-latest
-    defaults:
-      run:
-        working-directory: "Projeto NR Segurança completo e corrigido"
     steps:
       - name: Baixar o código
         uses: actions/checkout@v4
@@ -48,6 +45,8 @@ jobs:
         shell: bash
         run: |
           set -e
+          for d in Projeto*/; do mv "$d" projeto; break; done
+          cd projeto
           mkdir -p /tmp/nr-backup
           cp -R lib assets pubspec.yaml analysis_options.yaml README.md /tmp/nr-backup/
           flutter create --platforms=windows --project-name nr_seguranca --org br.com.luiz .
@@ -56,28 +55,25 @@ jobs:
           cp /tmp/nr-backup/pubspec.yaml /tmp/nr-backup/analysis_options.yaml /tmp/nr-backup/README.md .
 
       - name: Baixar as dependências
-        run: flutter pub get
+        run: cd projeto && flutter pub get
 
       - name: Compilar para Windows (release)
-        run: flutter build windows --release
+        run: cd projeto && flutter build windows --release
 
       - name: Zipar a pasta do executável
         shell: pwsh
-        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath NR-Seguranca-Windows.zip
+        run: Compress-Archive -Path projeto/build/windows/x64/runner/Release/* -DestinationPath projeto/NR-Seguranca-Windows.zip
 
       - name: Publicar o artifact do Windows
         uses: actions/upload-artifact@v4
         with:
           name: NR-Seguranca-Windows
-          path: "Projeto NR Segurança completo e corrigido/NR-Seguranca-Windows.zip"
+          path: projeto/NR-Seguranca-Windows.zip
           if-no-files-found: error
 
   ios:
     name: iOS (.ipa sem assinatura)
     runs-on: macos-latest
-    defaults:
-      run:
-        working-directory: "Projeto NR Segurança completo e corrigido"
     steps:
       - name: Baixar o código
         uses: actions/checkout@v4
@@ -93,6 +89,8 @@ jobs:
         shell: bash
         run: |
           set -e
+          for d in Projeto*/; do mv "$d" projeto; break; done
+          cd projeto
           mkdir -p /tmp/nr-backup
           cp -R lib assets pubspec.yaml analysis_options.yaml README.md /tmp/nr-backup/
           flutter create --platforms=ios --project-name nr_seguranca --org br.com.luiz .
@@ -101,18 +99,19 @@ jobs:
           cp /tmp/nr-backup/pubspec.yaml /tmp/nr-backup/analysis_options.yaml /tmp/nr-backup/README.md .
 
       - name: Baixar as dependências
-        run: flutter pub get
+        run: cd projeto && flutter pub get
 
       # --no-codesign: compila sem assinatura da Apple (não temos certificado
       # aqui). A assinatura acontece depois, no computador do dono do iPhone,
       # com o Apple ID dele (AltStore/Sideloadly) ou com conta de desenvolvedor.
       - name: Compilar para iOS sem assinatura
-        run: flutter build ios --release --no-codesign
+        run: cd projeto && flutter build ios --release --no-codesign
 
       - name: Empacotar o Runner.app em .ipa
         shell: bash
         run: |
           set -e
+          cd projeto
           mkdir -p Payload
           cp -R build/ios/iphoneos/Runner.app Payload/
           zip -r NR-Seguranca-unsigned.ipa Payload
@@ -121,5 +120,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: NR-Seguranca-iOS-unsigned-ipa
-          path: "Projeto NR Segurança completo e corrigido/NR-Seguranca-unsigned.ipa"
+          path: projeto/NR-Seguranca-unsigned.ipa
           if-no-files-found: error
