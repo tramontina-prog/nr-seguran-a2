@@ -1,0 +1,125 @@
+# NR Segurança — build na nuvem (GitHub Actions)
+#
+# Dois jobs independentes:
+#   1. windows: compila o app para Windows e publica um .zip com o .exe
+#      (artifact "NR-Seguranca-Windows").
+#   2. ios: compila o app para iPhone em um Mac da nuvem (runner macos) e
+#      publica um .ipa SEM ASSINATURA (artifact "NR-Seguranca-iOS-unsigned-ipa").
+#
+# ATENÇÃO sobre o .ipa: ele é gerado com --no-codesign, ou seja, NÃO tem
+# assinatura da Apple e não instala sozinho no iPhone. Ele serve para ser
+# assinado/instalado com o Apple ID do próprio dono do aparelho, usando
+# ferramentas de sideload como AltStore ou Sideloadly no Windows, ou para
+# assinatura posterior com uma conta de desenvolvedor. Veja o passo a passo
+# em docs/WINDOWS-E-IOS.md.
+#
+# Como rodar: aba "Actions" do repositório no GitHub > "Build NR Segurança"
+# > "Run workflow". Também roda sozinho a cada push na branch main.
+
+name: Build NR Segurança
+
+"on":
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  windows:
+    name: Windows (.exe)
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: "Projeto NR Segurança completo e corrigido"
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Instalar o Flutter (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      # O repositório não traz a pasta windows/ (foi gerado sem o Flutter SDK).
+      # O flutter create gera a plataforma, mas sobrescreveria lib/, assets/ e
+      # pubspec.yaml com os do template — por isso o backup/restauração abaixo,
+      # mesma lógica do tool/setup.ps1.
+      - name: Gerar a plataforma Windows preservando o código
+        shell: bash
+        run: |
+          set -e
+          mkdir -p /tmp/nr-backup
+          cp -R lib assets pubspec.yaml analysis_options.yaml README.md /tmp/nr-backup/
+          flutter create --platforms=windows --project-name nr_seguranca --org br.com.luiz .
+          rm -rf lib assets test
+          cp -R /tmp/nr-backup/lib /tmp/nr-backup/assets .
+          cp /tmp/nr-backup/pubspec.yaml /tmp/nr-backup/analysis_options.yaml /tmp/nr-backup/README.md .
+
+      - name: Baixar as dependências
+        run: flutter pub get
+
+      - name: Compilar para Windows (release)
+        run: flutter build windows --release
+
+      - name: Zipar a pasta do executável
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath NR-Seguranca-Windows.zip
+
+      - name: Publicar o artifact do Windows
+        uses: actions/upload-artifact@v4
+        with:
+          name: NR-Seguranca-Windows
+          path: "Projeto NR Segurança completo e corrigido/NR-Seguranca-Windows.zip"
+          if-no-files-found: error
+
+  ios:
+    name: iOS (.ipa sem assinatura)
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: "Projeto NR Segurança completo e corrigido"
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Instalar o Flutter (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      # Mesma lógica do job do Windows: gera a pasta ios/ preservando o código.
+      - name: Gerar a plataforma iOS preservando o código
+        shell: bash
+        run: |
+          set -e
+          mkdir -p /tmp/nr-backup
+          cp -R lib assets pubspec.yaml analysis_options.yaml README.md /tmp/nr-backup/
+          flutter create --platforms=ios --project-name nr_seguranca --org br.com.luiz .
+          rm -rf lib assets test
+          cp -R /tmp/nr-backup/lib /tmp/nr-backup/assets .
+          cp /tmp/nr-backup/pubspec.yaml /tmp/nr-backup/analysis_options.yaml /tmp/nr-backup/README.md .
+
+      - name: Baixar as dependências
+        run: flutter pub get
+
+      # --no-codesign: compila sem assinatura da Apple (não temos certificado
+      # aqui). A assinatura acontece depois, no computador do dono do iPhone,
+      # com o Apple ID dele (AltStore/Sideloadly) ou com conta de desenvolvedor.
+      - name: Compilar para iOS sem assinatura
+        run: flutter build ios --release --no-codesign
+
+      - name: Empacotar o Runner.app em .ipa
+        shell: bash
+        run: |
+          set -e
+          mkdir -p Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          zip -r NR-Seguranca-unsigned.ipa Payload
+
+      - name: Publicar o artifact do iOS
+        uses: actions/upload-artifact@v4
+        with:
+          name: NR-Seguranca-iOS-unsigned-ipa
+          path: "Projeto NR Segurança completo e corrigido/NR-Seguranca-unsigned.ipa"
+          if-no-files-found: error
